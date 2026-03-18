@@ -1,0 +1,7 @@
+C:\Users\Hi-tech\source\repos\PODS LAB 5\obj\Debug\PODS LAB 5.csproj.AssemblyReference.cache
+C:\Users\Hi-tech\source\repos\PODS LAB 5\obj\Debug\PODS LAB 5.csproj.CoreCompileInputs.cache
+C:\Users\Hi-tech\source\repos\PODS LAB 5\bin\Debug\PODS LAB 5.exe.config
+C:\Users\Hi-tech\source\repos\PODS LAB 5\bin\Debug\PODS LAB 5.exe
+C:\Users\Hi-tech\source\repos\PODS LAB 5\bin\Debug\PODS LAB 5.pdb
+C:\Users\Hi-tech\source\repos\PODS LAB 5\obj\Debug\PODS LAB 5.exe
+C:\Users\Hi-tech\source\repos\PODS LAB 5\obj\Debug\PODS LAB 5.pdb
